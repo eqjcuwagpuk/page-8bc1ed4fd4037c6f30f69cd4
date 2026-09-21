@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2e446c5dc4fe269906a3c2cb",
+  "owner": "eqjcuwagpuk",
+  "repo": "page-8bc1ed4fd4037c6f30f69cd4",
+  "title": "土豆云(POTATO)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8bc1ed4fd4037c6f30f69cd4",
+      "a": "土豆云(POTATO)",
+      "b": "2027最新官网",
+      "entity": "土豆云(POTATO)",
+      "brand": "土豆云(POTATO)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cb019210243c920a00ca4e9f10fb4133eea0371e3136f0dde9cb283cba4b6808",
+      "content": {
+        "primary_entity": "土豆云(POTATO)",
+        "keyword1": "土豆云(POTATO)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选客户端，Windows、macOS、iOS、Android 与路由器均有对应方案。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置土豆云",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付与年付灵活可选。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并带 IPLC 专线；团队版每月 1000GB、支持 20 台设备与专属路由。按设备数量与流量需求挑选，再到客户端导入订阅即可。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路三个角度，快速定位合适的套餐档位。",
+          "AI_FEATURES_TITLE": "套餐挑选要点",
+          "AI_FEATURE_TEXT_1": "基础版约 100GB、旗舰版 300GB、团队版 1000GB，按日常用量判断。",
+          "AI_FEATURE_TITLE_1": "流量与设备数匹配",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数量选择。",
+          "AI_FEATURE_TITLE_2": "同时在线设备",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线，团队版配 VIP 高带宽节点，按线路需求挑选。",
+          "AI_FEATURE_TITLE_3": "线路与节点差异",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，三步完成初步配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "土豆云(POTATO)提供基础版、旗舰版与团队版三档订阅，覆盖 100GB 到 1000GB 月度流量，支持 3 至 20 台设备同时在线，并针对流媒体与游戏场景配置对应线路。",
+          "AI_HERO_SUBTITLE": "三档订阅，按设备与流量挑选",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖日常到团队场景",
+          "AI_HIGHLIGHT_2": "月付年付灵活，年付更省",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏专线",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版平衡流量与设备数，团队版面向多设备与高带宽场景。年付价格为月付的十个月左右，长期使用更划算。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量需求，在基础版、旗舰版、团队版之间选择。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数与线路类型，核对是否满足流媒体或游戏需求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应设备客户端中导入订阅信息，按客户端文档完成连接配置。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "土豆云套餐速览",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、支持3台设备；旗舰版每月300GB、支持5台设备；团队版每月1000GB、支持20台设备。根据日常用量和设备数量选择即可。",
+          "AI_FAQ_ANSWER_2": "可以。土豆云支持手机、电脑等常见平台的客户端，导入订阅后即可使用，具体配置方式可参考对应客户端文档。",
+          "AI_FAQ_ANSWER_3": "支付成功后，在客户端中导入订阅链接，选择节点连接即可。不同客户端的导入位置略有差异，按客户端文档操作即可完成。",
+          "AI_FAQ_ANSWER_4": "基础版适合个人轻度使用，旗舰版增加了IPLC专线游戏加速优化，适合对延迟敏感的游戏或流媒体场景。",
+          "AI_FAQ_ANSWER_5": "登录用户中心即可查看当前套餐的流量使用和设备在线情况，也可以根据需要随时升级套餐。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "土豆云套餐的流量和设备数怎么选？",
+          "AI_FAQ_QUESTION_2": "土豆云支持哪些设备客户端？",
+          "AI_FAQ_QUESTION_3": "订阅如何导入到客户端？",
+          "AI_FAQ_QUESTION_4": "旗舰版比基础版多了什么？",
+          "AI_FAQ_QUESTION_5": "如何查看已用流量和剩余流量？",
+          "AI_FAQ_TITLE": "关于订阅与套餐的常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zdzln.cn",
+    "host": "zdzln.cn"
+  },
+  "file_hashes": {
+    "index.html": "51154128ade7c1fbdbe55a42d8b228b91aed49e9e70aa7d1265fae8edb761c5c",
+    "sitemap.xml": "36dec9f7d323057e3d7cefcc04b8ce4a18ac1fee95a0531d2308c81aacff8872",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7f2d0b9b340b6d1f2a98100e1fc4f0e03c50cf9886bcd864f8f700f1a098c348",
+    "robots.txt": "acdfb505e37fa7076714d62c097ea8079dd75b37305e095c1b941d5d44ef5d76",
+    "57e917fe92e7ccf553ab56037c16cb42.txt": "d38429cb9c9a0dfcfd44be1d27815171e3d444aaf982ec4cdb98ea2cd37bca1d"
+  },
+  "revision": "6a881aff55010b35aa1e7ff6e276b43eda9f9b10b926fd45efab7652be8c9b09"
+}
